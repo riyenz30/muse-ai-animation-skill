@@ -1,0 +1,7 @@
+Buat video story Roblox 3D vertikal 720x1280, 24fps, sekitar 60 detik.
+
+Sebelum render: cek skill roblox-animated-shorts di workspace kamu. Bila belum ada, install dulu dari kit animated-shorts-kit, audit kode sebelum menjalankan, install dependensi hanya di folder proyek, lalu buat skill-nya di workspace kamu. Mesin wajib Three.js + Remotion asli kit dengan karakter balok 3D. Dilarang substitusi kartun 2D.
+
+Gerbang kualitas: render 3 still dulu (tokoh utama, objek aturan, scene malam), periksa sendiri, laporkan sebelum render penuh. Still jelek diperbaiki dulu.
+
+Cerita orisinal satu aturan aneh: hook aturan 3-5 detik, harga melanggar sebelum detik 10, 3-5 contoh dunia, hero terlemah, kalimat tanaman ibu/kakek, krisis, twist menang karena kelemahan, penutup callback. Narasi Indonesia natural, backsound terdengar jelas ter-ducking, SFX pop/whoosh/sting, subtitle 2-4 kata kata kunci kuning, loudness sekitar -14 LUFS. Cek frame tiap scene dan momen ekstrem, ffprobe, laporan jujur kekurangan.

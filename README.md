@@ -20,6 +20,10 @@ examples/
   01-explainer-stickman-mimpi-horor.txt
   02-roblox-satu-aturan-aneh.txt
   03-horor-pamali-stickman.txt
+kits/
+  roblox/byte-lab-robloxshorts-v3.zip   Kit render Roblox 3D
+  stickman/cartoon-short-kit.zip        Kit render stickman toon 3D
+  stickman/SKILL.md                     Skill bawaan kit stickman
 LICENSE
 ```
 
@@ -32,18 +36,18 @@ LICENSE
 
 Contoh prompt siap tempel ada di folder `examples/`.
 
-## Syarat kit dan cara install
+## Kit dan cara install
 
-Skill ini adalah standar dan alur produksi. **Kit render tidak termasuk di repo ini**, ambil kit dari sumber aslinya masing-masing. Mesin rendernya berasal dari kit animasi tiap format:
+**Kit render sudah termasuk di repo ini** di folder `kits/`, tinggal unduh dan install, tidak perlu cari ke tempat lain:
 
-- Roblox 3D memakai kit `animated-shorts-kit` (Three.js + Remotion).
-- Stickman memakai kit `cartoon-short-kit` (three.js toon).
+- Roblox 3D: `kits/roblox/byte-lab-robloxshorts-v3.zip` (three.js, render frame-by-frame di headless Chromium via Playwright, encode ffmpeg). Di dalam zip ada `SKILL.md` dan `kit/README.md` berisi setup lengkapnya.
+- Stickman toon 3D: `kits/stickman/cartoon-short-kit.zip` (three.js toon) plus `kits/stickman/SKILL.md`, skill bawaan kit-nya.
 
 Langkah install yang aman:
 
-1. Unduh kit dari sumbernya, ekstrak ke folder proyek terpisah.
+1. Unduh zip kit format yang dibutuhkan dari folder `kits/`, ekstrak ke folder proyek terpisah.
 2. Audit kode sebelum menjalankan apa pun. Jangan jalankan script setup apa adanya tanpa membaca isinya.
-3. Install dependensi hanya di folder proyek, jangan global.
+3. Install dependensi hanya di folder proyek, jangan global. Roblox: `npm install`, `npx playwright install chromium`, `pip install pocketsphinx numpy`, ffmpeg di PATH (detail di `kit/README.md` dalam zip). Stickman: ikuti `kits/stickman/SKILL.md`.
 4. Bila ada bagian kit yang hilang, lengkapi mengikuti petunjuk di SKILL.md format tersebut. Untuk stickman, bagian yang lazim hilang adalah library toon, three.js, dan script mixer audio.
 5. Di CPU tanpa GPU, render headless butuh flag SwiftShader dan folder temp lokal. Detail dan jebakannya ada di SKILL.md masing-masing.
 

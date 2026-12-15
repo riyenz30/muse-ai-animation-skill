@@ -1,0 +1,58 @@
+Tugasmu: buat satu video explainer education style stickman toon 3D, topik "Kenapa kita bisa mimpi horor dikejar setan saat tidur dan saat lari menghindar gerakan kita melambat banget, dan kenapa kalau mimpi kencing kadang kita bisa ngompol beneran?"
+Kerjakan tahap demi tahap, jangan jawab tidak bisa. Bahasa Indonesia, zona waktu WIB. Laporkan progres singkat berkala, jangan janji jam selesai pasti.
+
+LANGKAH 1 — CEK ATAU INSTALL SKILL STICKMAN DULU (WAJIB)
+Jangan langsung render. Cek dulu apakah workspace-mu sudah punya skill stickman toon 3D yang terbukti jalan. Kamu boleh melewati install HANYA bila bisa menyebut bukti konkretnya, misalnya proyek kit yang sudah menghasilkan video toon 3D dan file skill-nya ada. Bila belum ada atau belum terbukti, install dulu:
+1. Siapkan kit stickman `cartoon-short-kit` dari sumber aslinya. Kit tidak termasuk di repo skill ini, yang dibagikan di sini adalah skill dan standar produksinya.
+2. Baca SKILL.md di dalam kit. Audit kode sebelum menjalankan apa pun: cari perintah jaringan, kredensial, penghapusan, path di luar folder proyek. Install dependensi hanya di folder proyek terisolasi, jangan install global, jangan sentuh produksi.
+3. Kit ini zip-nya tidak lengkap. Lengkapi bagian hilang dengan cara yang sudah terbukti jalan:
+   - three.js resmi versi r160 dari npm (npm pack three@0.160.0, ambil package/build/three.module.js).
+   - vendor/toon.ts yang hilang ditulis sendiri mengikuti API yang dipanggil roman.js dan main.js kit (Pen, FACE, headBlob, dan kawan-kawannya), lalu gabungkan jadi toon.js.
+   - mix.py yang hilang ditulis sendiri: stem musik dan SFX, ducking lembut, musik dikunci -6,0 dB terhadap suara, puncak SFX maksimal 0,7 kali puncak suara.
+   - setup.sh kit JANGAN dijalankan apa adanya. Chromium sistem sering menolak launch, pakai Playwright Chromium yang diunduh ke folder proyek bila perlu.
+4. Buat skill custom stickman di workspace-mu sendiri dari standar di prompt ini, termasuk jebakannya: cahaya preset kit terlalu terang di render target byte (turunkan hemi sekitar 0,6 dan sun sekitar 1,1, malam 0,55/0,85), PointLight three r160 fisik intensitasnya kecil, kamera tracking offset tetap bisa kehilangan tokoh, subtitle satu kalimat penuh ditolak, backsound terlalu sunyi ditolak.
+5. Engine wajib toon 3D asli kit: three.js, MeshToonMaterial gradien 2-step, tekstur lukis canvas, kartu karakter bean-head 2D ber-outline tinta plum di dunia 3D toon ber-outline tinta hitam (ink pass normal+depth), DOF, grade, kamera 3D meluncur.
+LARANGAN KERAS: jangan substitusi 2D datar, jangan HyperFrames, jangan kartun datar. Itu gaya yang sudah ditolak. Bila engine asli benar-benar tidak bisa jalan setelah usaha wajar, laporkan persis kendalanya ke grup dan berhenti, jangan diam-diam mengganti gaya.
+
+LANGKAH 2 — GERBANG 3 STILL SEBELUM RENDER PENUH (WAJIB)
+Sebelum render video penuh, render dulu 3 still frame contoh dan laporkan ke grup:
+1. Tokoh utama stickman bean-head di kamar tidur malam.
+2. Setan siluet mengejar di lorong mimpi gelap.
+3. Scene penjelasan berpapan tanda, misalnya otak saat tidur REM atau sinyal kandung kemih.
+Periksa sendiri still-nya: gaya bean-head toon 3D outline tinta terbaca, environment hidup berlapis, tidak ada area hitam kosong, tokoh tidak tertutup tiang/prop, teks papan tanda terbaca benar tidak terbalik. Bila still jelek atau gayanya meleset, perbaiki dulu dan render still ulang. Jangan render video penuh sebelum still lolos dan dilaporkan.
+
+LANGKAH 3 — RISET FAKTA DULU, BARU NASKAH
+Topik ini dua pertanyaan dalam satu video. Riset dari sumber tepercaya dulu (jurnal, universitas, lembaga kesehatan, review ilmiah), sebut sumbernya di laporan akhir. Aturan fakta:
+- Tidak mengarang angka, persentase, atau statistik.
+- Teori yang belum pasti wajib disebut "diduga" atau "masih diteliti", jangan disampaikan sebagai fakta mutlak.
+- Jangan mendiagnosis penonton. Di penutup boleh saran umum: bila ngompol atau mimpi buruk sering terjadi dan mengganggu, konsultasikan ke tenaga kesehatan.
+- Penjelasan yang harus tercakup, sesuaikan dengan hasil risetmu:
+  a. Saat tidur REM, otak sangat aktif dan mimpi terasa nyata, sementara otot tubuh lumpuh sementara (atonia) supaya kita tidak memeragakan mimpi.
+  b. Mimpi dikejar adalah tema mimpi buruk yang umum, diduga terkait otak memproses ancaman, stres, dan kecemasan, seolah latihan menghadapi bahaya. Sampaikan sebagai dugaan/teori, bukan kepastian.
+  c. Kenapa lari di mimpi terasa melambat banget seperti di lumpur: diduga karena sinyal gerak dari otak tidak diteruskan penuh ke otot yang sedang lumpuh, dan umpan balik dari tubuh tidak kembali normal, jadi usaha lari terasa berat dan tidak sebanding hasilnya. Tandai sebagai penjelasan yang masih diperdebatkan bila risetmu bilang begitu.
+  d. Sinyal kandung kemih penuh bisa masuk ke mimpi jadi adegan mencari toilet atau kencing, karena otak menafsirkan sinyal tubuh ke dalam cerita mimpi.
+  e. Kenapa kadang terbangun tepat waktu dan kadang ngompol beneran: tergantung seberapa lelap tidur, seberapa kuat sinyalnya, kelelahan, minum banyak sebelum tidur, dan seberapa cepat otak merespons sinyal untuk bangun. Pada anak, kontrol kandung kemih saat tidur memang masih berkembang. Sampaikan umum saja, tanpa diagnosis.
+- Struktur video: hook dua pertanyaan dalam 3 detik pertama, misalnya "Kenapa di mimpi dikejar setan lari kita lemot banget, dan kenapa mimpi kencing bisa jadi ngompol beneran?" Lalu penjelasan bagian pertama, transisi jelas ke bagian kedua, penutup pertanyaan komentar, misalnya "Kamu tim mimpi dikejar atau tim mimpi cari toilet?"
+
+LANGKAH 4 — VISUAL DAN CERITA
+- Durasi 90-120 detik karena dua pertanyaan. Vertikal 720x1280, 24fps, tanpa watermark.
+- Minimal 6 background berbeda dan hidup, berganti mengikuti penjelasan, bukan satu background di-zoom terus. Contoh scene: kamar tidur malam tokoh terlelap, dunia mimpi lorong gelap setan siluet mengejar, kaki berlari tapi gerakan melambat seperti lumpur, ruang otak dan sinyal tubuh dengan papan tanda, kamar mandi dalam mimpi, tokoh bangun kaget di kasur. Boleh ganti scene asal dua pertanyaan tetap terjawab visual.
+- Karakter stickman bean-head hanya muncul secukupnya, benda dan proses adalah bintang utama: otak menyala, sinyal saraf, otot yang terkunci, kandung kemih dan sinyalnya, papan tanda istilah.
+- Papan tanda istilah besar terbaca: misalnya TIDUR REM, OTOT LUMPUH SEMENTARA, SINYAL KANDUNG KEMIH, OTAK MENJAHIT SINYAL. Teks diegetik harus terbaca benar, tidak terbalik cermin.
+- Dunia 3D toon hidup: fog warna horizon, langit dan bulan, lampu kamar, kabut lorong, kunang-kunang atau debu cahaya, sesuatu selalu bergerak di tiap scene. Malam tetap biru hidup, tidak ada area hitam kosong.
+- Kamera 3D bervariasi: push-in wajah takut, tracking/orbit mengikuti lari, pull-back reveal lorong, insert otak/kandung kemih, reaksi close-up bangun kaget. Hard cut hanya lompat tempat/waktu.
+- Karakter tidak pernah beku: napas, kedip, gemetar, lari fase langkah dengan kaki menempel, ekspresi takut berubah di kata penting. Reaksi visual mendarat 0-3 frame sebelum katanya.
+- Setan cukup siluet mengancam, tidak perlu gore. Ini explainer, bukan horor murni.
+
+LANGKAH 5 — AUDIO DAN SUBTITLE
+- Narasi Bahasa Indonesia natural, tidak kaku, kalimat pendek bahasa lisan. Narasi tidak diedit setelah digenerate, gambar mengikuti narasi.
+- Backsound terdengar jelas di speaker HP, ter-ducking di bawah narasi, dikunci sekitar -6,0 dB terhadap suara, diukur bukan dikira-kira. Nuansa malam misterius ringan untuk bagian mimpi, jangan menenggelamkan suara.
+- SFX presisi: whoosh transisi scene, pop papan tanda, ding fakta penting, langkah lari yang makin melambat dan berat, detak jantung saat dikejar, napas panik, bunyi air/toilet secukupnya, sting kecil saat bangun kaget. Puncak SFX maksimal 0,7 kali puncak suara.
+- Subtitle 2-4 kata per potong, kecil di bawah, kata kunci kuning (#ffd83d), putih ber-outline hitam, sinkron suara. Satu kalimat penuh per frame ditolak.
+- Loudness akhir sekitar -14 LUFS, true peak sekitar -1,5 dB, diukur dan dilaporkan angkanya.
+
+LANGKAH 6 — RENDER DAN VERIFIKASI
+- Render internal 540x960 lalu upscale lanczos ke 720x1280 boleh, seperti cara terbukti, laporkan apa adanya. Chunk paralel boleh supaya cepat.
+- Sebelum lapor selesai, verifikasi: ffprobe (720x1280, 24fps, durasi, ada audio), loudness terukur, blackdetect dan freezedetect bersih, contact sheet frame final tiap scene plus momen ekstrem diperiksa visual satu-satu: gaya toon 3D terbaca, tidak ada area hitam, gerakan sinkron, subtitle terbaca, papan tanda benar.
+- Laporan akhir ke grup: file video, durasi, waktu render, sumber fakta yang dipakai, angka loudness, dan kekurangan jujur apa adanya. Jangan melebih-lebihkan hasil.
+- Cerita dan visual orisinal, jangan meniru video kreator lain shot demi shot.

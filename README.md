@@ -1,6 +1,6 @@
-# MANUKSTORY Animation Skills
+# Muse AI Animation Skill
 
-Skill animasi untuk membuat video pendek vertikal dengan Muse, dipakai di channel **MANUKSTORY**. Isinya standar produksi yang sudah terbukti menghasilkan video jadi, bukan sekadar teori.
+Skill animasi untuk membuat video pendek vertikal dengan Muse, untuk Muse AI. Isinya standar produksi yang sudah terbukti menghasilkan video jadi, bukan sekadar teori.
 
 ## Format yang didukung
 
@@ -87,4 +87,4 @@ MIT. Lihat [LICENSE](LICENSE).
 
 ## Kredit
 
-Dibuat dan dipakai oleh **MANUKSTORY**. Cerita, karakter, dan naskah video tetap harus orisinal. Referensi channel lain hanya untuk struktur dan rumus, jangan meniru konten kreator lain.
+Dibuat untuk Muse AI. Cerita, karakter, dan naskah video tetap harus orisinal. Referensi channel lain hanya untuk struktur dan rumus, jangan meniru konten kreator lain.

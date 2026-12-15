@@ -1,0 +1,7 @@
+Buat video horor pamali style stickman toon 3D vertikal 720x1280, 24fps, sekitar 90 detik. Judul: Jangan Menyapu Malam Hari.
+
+Sebelum render: cek skill stickman-cartoon-short di workspace kamu. Bila belum ada, install dulu dari kit cartoon-short-kit, audit kode, lengkapi bagian yang hilang mengikuti SKILL.md, buat skill-nya di workspace kamu. Engine wajib three.js toon 3D asli kit, karakter bean-head outline tinta di dunia 3D. Dilarang substitusi 2D datar.
+
+Gerbang kualitas: render 3 still dulu (tokoh utama, setan, scene malam), periksa sendiri, laporkan sebelum render penuh.
+
+Struktur: hook pamali 3 detik, tokoh melanggar, eskalasi, bisikan orang tua, hening sebelum puncak, sting sekali, twist, penutup pertanyaan. Minimal 6 scene beda, environment malam desa padat hidup, setan lokal mengancam. Narasi Indonesia dengan bisikan 2-4 momen, musik horror berlapis ter-ducking terdengar, SFX presisi, subtitle 2-4 kata kata kunci kuning, loudness sekitar -14 LUFS. Cek frame, ffprobe, laporan jujur kekurangan.
